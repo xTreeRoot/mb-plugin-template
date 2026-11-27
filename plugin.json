@@ -1,6 +1,6 @@
 {
   "id": "mb-plugin-template",
-  "name": "MB 插件模板（试听示例）",
+  "name": "山海插件模板（试听示例）",
   "version": "0.1.0",
   "main": "index.js",
   "playback": "stream",
